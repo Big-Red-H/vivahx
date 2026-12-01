@@ -8,8 +8,8 @@
  "stars": 5,
  "topics": [],
  "archived": false,
- "updated": "2026-11-29",
+ "updated": "2026-12-01",
  "intro": "A commented example is supplied in `phxd.yaml.example`. Unknown settings or values of the wrong type stop the server with an error message rather than being ignored. Settings derived from another one follow it: changing **\"db\\_file\\_basepath\"** also moves the database files and **\"LOG\\_FILE\"** unless they are set explicitly.\n\nThe configuration can also be altered directly inside config.py (advanced users) or via a supplied interactive tool. Settings in `phxd.yaml` take precedence over config.py.",
  "readme_images": [],
- "readme_sha": "4f303a227ecd8dbc00923d112d0035791c147fe0"
+ "readme_sha": "5f2f3e20201f500442b82ff439fe0edc869877b7"
 }
