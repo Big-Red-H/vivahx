@@ -8,13 +8,13 @@
  "stars": 7,
  "topics": [],
  "archived": false,
- "updated": "2026-03-13",
- "intro": "Mobius Hotline Client is a cross-platform command line [Hotline](https://en.wikipedia.org/wiki/Hotline_Communications) client implemented in Golang.\n\n* Provide a fully featured CLI Hotline for modern macOS, Linux, BSD, and Windows.\n* Provide an example of how to use the [hotline](https://github.com/jhalter/mobius) package to build a client",
+ "updated": "2026-12-19",
+ "intro": "A terminal client for [Hotline](https://en.wikipedia.org/wiki/Hotline_Communications), the late-90s chat, news, and file-sharing network that still has active servers today. Runs on macOS, Linux, BSD, and Windows.\n\nDownload an archive for your platform (Linux, macOS, or Windows; amd64 or arm64) from the [releases page](https://github.com/jhalter/mobius-hotline-client/releases).",
  "readme_images": [
   {
    "file": "readme-1.jpg",
    "source": "https://github.com/user-attachments/assets/bdc71179-08ba-40fe-a521-7fb03ba11c51"
   }
  ],
- "readme_sha": "a705e5faddb08e9d5b86d2271f1176d297913b92"
+ "readme_sha": "10a8a71fa660d6a26d84bf246114021935ab3a72"
 }
