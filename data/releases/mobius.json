@@ -2,6 +2,66 @@
  "id": "mobius",
  "releases": [
   {
+   "version": "v0.24.2",
+   "title": "v0.24.2",
+   "date": "2026-12-19",
+   "url": "https://github.com/jhalter/mobius/releases/tag/v0.24.2",
+   "notes": "## Changelog\n* ad8b2ce30581a17f6a76ea0b2313d1f0dc1d7297 Accept only 2- or 4-byte user icon IDs\n* 9f53a0017e8f452b0c9868160a639e50d96251ef Bump Go to 1.27.5 and golang.org/x/net to v0.64.0\n* 5d2ac80002184d4e1a2162a938b6b322f848c312 Check news paths and names when creating or deleting news items\n* 2ae90a0fdc372f14a7d3b055a3348cdbaa679086 Claim each file transfer reference number once\n* a57e5cfeaa532b5b67f06032284e58b490dc88c5 Close file transfer connections that never send a header\n* 11c6024716196a5bb3eb5816007bd9058778c57d Close session connections that do not log in promptly\n* b985d4ec98e00beb4ab9750af62e485a6e9e10da Drop pending file transfers when their session ends\n* e105e5e09e6febcbfb6688c53a194b1351829ac6 Expire unused file transfer reference numbers after five minutes\n* ab54f6dc0edafc21c06423eb9a451b65fc11d473 Fix a race in the icon forgery test\n* 65c010b73c564ece4411612079c748a00fe4966a Honour refuse private chat when inviting to an existing chat\n* cb6e96ed6cad5835e356e2820a876d2b704ae8e9 Keep accepting connections after temporary accept errors\n* 32b9873cfd02610abdd1cce1cfb13f20dcc74820 Limit logged-in sessions per IP address\n* 7c49c974ff555de61c6caac3af42fa57d2527669 Never replace a pending transfer, and register downloads complete\n* 9f1cece531269973ff9c70395fbc3afbc4352ea9 Notify only message board readers of new posts\n* 667385d4f967946cf5b07e07c183b5f3ddff8ee0 Omit numeric transaction types from named request logs\n* 6272a3327a02459ffffb4040079079fe1d96aa7a Prevent account maintenance from exceeding the caller's own access\n* 82f954b914bf1fb753a43e43dfd815f8eee022a9 Queue downloads over MaxDownloads and MaxDownloadsPerClient\n* bdf351a08c1828e170049a85e3a92a4011e0f0ea Redact tracker passwords in logs\n* 3094b53c19b2310d9808aa26991a1a20fa13b8e8 Refuse news posts outside a category and posts that break the list\n* b5c4bbd9d7e469d220d01279ed2b3c42dc757c0c Reject file path items and names that are not a single component\n* 4bd01bfff305bb10b0b709fa054e45ab3a9ac2dc Show a Mobius startup banner on interactive terminals\n* 1788834574b3207935d87aec3f890685ad702b92 Skip client IDs that are still in use\n* 7f091d64d92ab6775b1ef03c33286b5f1463f421 Stop clients that cannot view Drop Boxes from changing them\n* 6991a30a52acb91caf6dc8f9be5c3b1ddfb251a5 Stop panicking on unknown chat IDs and truncated news paths\n* 55835e5b36410fdf0e7ec931ea65272d40520381 Treat the GetUser password placeholder as unchanged\n* 320c3d41af1191aaf591747d5099749fdd69bb2e Use Charm Log for interactive stdout and keep structured file logs\n* 8b454e87dff5a9d44c0a1f55fce339ecdefead0f Warn at startup when admin still has the default password\n* b44b34d82eb3ac4291a87c98beae998f12c2c67e ci: bump GitHub Actions and move to GoReleaser v2\n\n",
+   "prerelease": false,
+   "source": "github",
+   "files": [
+    {
+     "name": "mobius_server_Darwin_arm64.tar.gz",
+     "size": 8863420,
+     "source_url": "https://github.com/jhalter/mobius/releases/download/v0.24.2/mobius_server_Darwin_arm64.tar.gz",
+     "path": "mobius/v0.24.2/mobius_server_Darwin_arm64.tar.gz",
+     "mirrored": false
+    },
+    {
+     "name": "mobius_server_Darwin_x86_64.tar.gz",
+     "size": 9732441,
+     "source_url": "https://github.com/jhalter/mobius/releases/download/v0.24.2/mobius_server_Darwin_x86_64.tar.gz",
+     "path": "mobius/v0.24.2/mobius_server_Darwin_x86_64.tar.gz",
+     "mirrored": false
+    },
+    {
+     "name": "mobius_server_Linux_arm64.tar.gz",
+     "size": 8456639,
+     "source_url": "https://github.com/jhalter/mobius/releases/download/v0.24.2/mobius_server_Linux_arm64.tar.gz",
+     "path": "mobius/v0.24.2/mobius_server_Linux_arm64.tar.gz",
+     "mirrored": false
+    },
+    {
+     "name": "mobius_server_Linux_armv6.tar.gz",
+     "size": 8822032,
+     "source_url": "https://github.com/jhalter/mobius/releases/download/v0.24.2/mobius_server_Linux_armv6.tar.gz",
+     "path": "mobius/v0.24.2/mobius_server_Linux_armv6.tar.gz",
+     "mirrored": false
+    },
+    {
+     "name": "mobius_server_Linux_x86_64.tar.gz",
+     "size": 9530787,
+     "source_url": "https://github.com/jhalter/mobius/releases/download/v0.24.2/mobius_server_Linux_x86_64.tar.gz",
+     "path": "mobius/v0.24.2/mobius_server_Linux_x86_64.tar.gz",
+     "mirrored": false
+    },
+    {
+     "name": "mobius_server_Windows_arm64.zip",
+     "size": 8565913,
+     "source_url": "https://github.com/jhalter/mobius/releases/download/v0.24.2/mobius_server_Windows_arm64.zip",
+     "path": "mobius/v0.24.2/mobius_server_Windows_arm64.zip",
+     "mirrored": false
+    },
+    {
+     "name": "mobius_server_Windows_x86_64.zip",
+     "size": 9802362,
+     "source_url": "https://github.com/jhalter/mobius/releases/download/v0.24.2/mobius_server_Windows_x86_64.zip",
+     "path": "mobius/v0.24.2/mobius_server_Windows_x86_64.zip",
+     "mirrored": false
+    }
+   ]
+  },
+  {
    "version": "v0.24.1",
    "title": "v0.24.1",
    "date": "2026-12-14",
