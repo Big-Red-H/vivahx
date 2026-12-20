@@ -8,7 +8,7 @@
  "stars": 7,
  "topics": [],
  "archived": false,
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "intro": "A terminal client for [Hotline](https://en.wikipedia.org/wiki/Hotline_Communications), the late-90s chat, news, and file-sharing network that still has active servers today. Runs on macOS, Linux, BSD, and Windows.\n\nDownload an archive for your platform (Linux, macOS, or Windows; amd64 or arm64) from the [releases page](https://github.com/jhalter/mobius-hotline-client/releases).",
  "readme_images": [
   {
@@ -16,5 +16,5 @@
    "source": "https://github.com/user-attachments/assets/bdc71179-08ba-40fe-a521-7fb03ba11c51"
   }
  ],
- "readme_sha": "b519e12801a94b1a106c4488de9dac4014ed04e6"
+ "readme_sha": "de400b4beb64f6bc7bb8879f232739e861b6bd11"
 }
