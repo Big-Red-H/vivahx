@@ -2,6 +2,59 @@
  "id": "mobius-client",
  "releases": [
   {
+   "version": "v0.5.0",
+   "title": "v0.5.0",
+   "date": "2026-12-20",
+   "url": "https://github.com/jhalter/mobius-hotline-client/releases/tag/v0.5.0",
+   "notes": "## Changelog\n* bb1774f7dfb5bb6fb0ad6cbd5912fa51e9420700 chore: remove CLAUDE.md and the IntelliJ module file\n* 1ba7a177518eb1ff67b1bf014eed6a6188504199 feat: add MacDomain to the default bookmarks\n* 1949de222490cab205e26fe0b32a7e15ed4849bc feat: add Quickview to the files browser\n* fd35bd24d0f96a2bd3a94c2ae877462eab8e53c4 feat: add themes, chat highlights and livelier chrome\n* 95311df4c485b6d21c51533a34eee15805db3024 feat: draw subscreens on a solid panel\n* bcf949489bf0ad5d98875406509d7758f115a1b6 feat: drop the server status bar\n* 14dd0471ed2c2520b4e98da289e36e1f5f32d8eb feat: float panels over the screen beneath\n* 3c7244b4db5f331a1e4a70c2637393c231ac0e75 feat: polish the UI with Charm components and a Hotline theme\n* ba83ccaf43cc1e7ec22527515052f96bae711208 feat: preview classic Mac PICT pictures in Quickview\n* bde0f8cdb3fab6d5e73e4ebd87f86fb65bd605be feat: rework the home screen and its banners\n* 335e4324b2c453d18221ae0f80b0b6cca7a4be5c feat: send private messages with enter\n* c0ba11d692a861a3793d2b6191ccbace73d5842e feat: store resource forks natively on macOS\n* 9d0d38f80a091172123015ba7e0853a8a38c75b0 fix: build modal and account delete messages before returning the command\n* cbc6078433b457e64e520f1a83ee04c5ed1ce5b5 fix: close removed sessions' connections from a command\n* f4019897baee3bf2f7bcbddeae2a6a14a362d5b1 fix: fill the window and align the server screen's columns\n* 192e2bbae57b5e2b6685e2826e909aad8a304a3b fix: fit every screen to the window\n* c624b0ef56bb61d73be4f615e6eca590e7f48b3e fix: harden the client against hostile server data\n* d2fd24fbcd9006131e3ae9e0082cd236d3aa4d73 fix: keep bookmark indexes in step after deleting one\n* f82b46b12ae05cc4236ed6486de564e05fd9dff3 fix: keep every permission category when saving an account\n* 0005653f6861eaed30f867039d4c00a61e094d8e fix: keep sessions alive for transactions over 64 KiB\n* bc6f04302ef3031ccd73a9fed74449f68b18f63e fix: keep the default download folder when Settings leaves it blank\n* 17db2a1f5ddb16f0a0edd9b17057f11e12b66bec fix: keep the files browser in step when the server refuses a folder\n* 9d3a201fd0bcd26d977af972c8b3528352bb0a20 fix: keep the transfers box still during folder downloads\n* e57bd373c17f85c7854e4dac7ad20d7e9c7f4948 fix: rename downloads around an orphaned resource fork sidecar\n* 68ec2ae569c3f315e27c3501955fb43c81d8cd96 fix: ring the bell through the program instead of writing to stdout\n* 4cb44b96d571b3c1309f6622eb320bf97498ac47 fix: send transactions from commands through an ordered outbox\n* 6d5117b562e5fe8ed296ef77bd8b60bbc8eaae84 fix: size list screens outside View\n* f9981c2d60b2cc46e8f9241ee3e9d3f6a8cbf643 fix: stop the animated server banner from flickering\n* 3cb38450c5ce3a383744bbc7d6a5fec491c83245 fix: time out and cancel server connections and tracker fetches\n* 3eff6db7d93ac5578d02a7f67d9591c61bf315d4 fix: upgrade mobius to v0.24.1 to fix client crashes\n* 1cf85204d6956bc72b0744a91928f992b74dcda4 fix: write preferences from commands\n\n",
+   "prerelease": false,
+   "source": "github",
+   "files": [
+    {
+     "name": "mobius-hotline-client_client_Darwin_arm64.tar.gz",
+     "size": 4848046,
+     "source_url": "https://github.com/jhalter/mobius-hotline-client/releases/download/v0.5.0/mobius-hotline-client_client_Darwin_arm64.tar.gz",
+     "path": "mobius-client/v0.5.0/mobius-hotline-client_client_Darwin_arm64.tar.gz",
+     "mirrored": false
+    },
+    {
+     "name": "mobius-hotline-client_client_Darwin_x86_64.tar.gz",
+     "size": 5222127,
+     "source_url": "https://github.com/jhalter/mobius-hotline-client/releases/download/v0.5.0/mobius-hotline-client_client_Darwin_x86_64.tar.gz",
+     "path": "mobius-client/v0.5.0/mobius-hotline-client_client_Darwin_x86_64.tar.gz",
+     "mirrored": false
+    },
+    {
+     "name": "mobius-hotline-client_client_Linux_arm64.tar.gz",
+     "size": 4522212,
+     "source_url": "https://github.com/jhalter/mobius-hotline-client/releases/download/v0.5.0/mobius-hotline-client_client_Linux_arm64.tar.gz",
+     "path": "mobius-client/v0.5.0/mobius-hotline-client_client_Linux_arm64.tar.gz",
+     "mirrored": false
+    },
+    {
+     "name": "mobius-hotline-client_client_Linux_x86_64.tar.gz",
+     "size": 4999229,
+     "source_url": "https://github.com/jhalter/mobius-hotline-client/releases/download/v0.5.0/mobius-hotline-client_client_Linux_x86_64.tar.gz",
+     "path": "mobius-client/v0.5.0/mobius-hotline-client_client_Linux_x86_64.tar.gz",
+     "mirrored": false
+    },
+    {
+     "name": "mobius-hotline-client_client_Windows_arm64.zip",
+     "size": 4713875,
+     "source_url": "https://github.com/jhalter/mobius-hotline-client/releases/download/v0.5.0/mobius-hotline-client_client_Windows_arm64.zip",
+     "path": "mobius-client/v0.5.0/mobius-hotline-client_client_Windows_arm64.zip",
+     "mirrored": false
+    },
+    {
+     "name": "mobius-hotline-client_client_Windows_x86_64.zip",
+     "size": 5262757,
+     "source_url": "https://github.com/jhalter/mobius-hotline-client/releases/download/v0.5.0/mobius-hotline-client_client_Windows_x86_64.zip",
+     "path": "mobius-client/v0.5.0/mobius-hotline-client_client_Windows_x86_64.zip",
+     "mirrored": false
+    }
+   ]
+  },
+  {
    "version": "v0.4.1",
    "title": "v0.4.1",
    "date": "2026-12-19",

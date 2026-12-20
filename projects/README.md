@@ -117,7 +117,7 @@ Downloads link to each `url`, so it has to keep working. Classic Mac software sh
 | [hx-ng](hx-ng/) | Clients |  | [mishan/hx-ng](https://github.com/mishan/hx-ng) |  |
 | [Invigoration](invigoration/) | Clients | v2.3.3 (2026-09-30) | [tagban/invigoration](https://github.com/tagban/invigoration) | 1 |
 | [Liteline](liteline/) | Clients |  | [website](https://agora.vespernet.net/) | 1 |
-| [Mobius Client](mobius-client/) | Clients | v0.4.1 (2026-12-19) | [jhalter/mobius-hotline-client](https://github.com/jhalter/mobius-hotline-client) | 1 |
+| [Mobius Client](mobius-client/) | Clients | v0.5.0 (2026-12-20) | [jhalter/mobius-hotline-client](https://github.com/jhalter/mobius-hotline-client) | 1 |
 | [Obsession](obsession/) | Clients | v109.05-alpha (2024-10-09) | [tjohnman/Obsession](https://github.com/tjohnman/Obsession) |  |
 | [rusty-hx](rusty-hx/) | Clients | 1.0.1 (2025-12-06) | [kangsterizer/rusty-hx](https://github.com/kangsterizer/rusty-hx) |  |
 | [Senesco](senesco/) | Clients |  | [Rampant-ai/Senesco](https://github.com/Rampant-ai/Senesco) |  |
