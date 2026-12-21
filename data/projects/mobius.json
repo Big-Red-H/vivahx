@@ -2,7 +2,7 @@
  "repo": "jhalter/mobius",
  "url": "https://github.com/jhalter/mobius",
  "description": "A Hotline server for macOS, Linux, and Windows",
- "homepage": "",
+ "homepage": "https://morphing.cloud/mobius",
  "license": "MIT",
  "language": "Go",
  "stars": 196,
@@ -11,8 +11,13 @@
   "hotline-server"
  ],
  "archived": false,
- "updated": "2026-12-19",
- "intro": "Mobius is a cross-platform command line [Hotline](https://en.wikipedia.org/wiki/Hotline_Communications) server implemented in Golang.\n\n- **Project Goal:** Make it simple to run a Hotline server on macOS, Linux, and Windows, with full compatibility for all popular Hotline clients.",
- "readme_images": [],
- "readme_sha": "14b19b1e00bac961b0e9e531482813d9c23ef43f"
+ "updated": "2026-12-21",
+ "intro": "Mobius is a [Hotline](https://en.wikipedia.org/wiki/Hotline_Communications) server for macOS, Linux, and Windows. Hotline is the late-90s chat, news, and file-sharing network that still has active servers today. Mobius aims to make running a server simple, with full compatibility for all popular Hotline clients.\n\nRun a server with the sample configuration in Docker:",
+ "readme_images": [
+  {
+   "file": "readme-1.jpg",
+   "source": "https://raw.githubusercontent.com/jhalter/mobius/master/docs/mobius.png"
+  }
+ ],
+ "readme_sha": "0e562dfea533bfb3d80b4e2cfe916895953ba284"
 }
