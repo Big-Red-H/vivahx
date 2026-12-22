@@ -2,6 +2,112 @@
  "id": "mobius-client",
  "releases": [
   {
+   "version": "v0.8.0",
+   "title": "v0.8.0",
+   "date": "2026-12-22",
+   "url": "https://github.com/jhalter/mobius-hotline-client/releases/tag/v0.8.0",
+   "notes": "## Changelog\n* 7e888d6647f1455b7ab00c3c966ff49d6267eae5 Add Settings to the quick menu, and rename us on servers right away\n* b67d310913ba22774b1c01226487c6cad03e5b3c Show the original Hotline user icons\n* ccff685b061b41303b546fd550373306ce457e4b Show user list names in one color, and red for admins\n\n",
+   "prerelease": false,
+   "source": "github",
+   "files": [
+    {
+     "name": "mobius-hotline-client_client_Darwin_arm64.tar.gz",
+     "size": 8115633,
+     "source_url": "https://github.com/jhalter/mobius-hotline-client/releases/download/v0.8.0/mobius-hotline-client_client_Darwin_arm64.tar.gz",
+     "path": "mobius-client/v0.8.0/mobius-hotline-client_client_Darwin_arm64.tar.gz",
+     "mirrored": false
+    },
+    {
+     "name": "mobius-hotline-client_client_Darwin_x86_64.tar.gz",
+     "size": 8651448,
+     "source_url": "https://github.com/jhalter/mobius-hotline-client/releases/download/v0.8.0/mobius-hotline-client_client_Darwin_x86_64.tar.gz",
+     "path": "mobius-client/v0.8.0/mobius-hotline-client_client_Darwin_x86_64.tar.gz",
+     "mirrored": false
+    },
+    {
+     "name": "mobius-hotline-client_client_Linux_arm64.tar.gz",
+     "size": 7665864,
+     "source_url": "https://github.com/jhalter/mobius-hotline-client/releases/download/v0.8.0/mobius-hotline-client_client_Linux_arm64.tar.gz",
+     "path": "mobius-client/v0.8.0/mobius-hotline-client_client_Linux_arm64.tar.gz",
+     "mirrored": false
+    },
+    {
+     "name": "mobius-hotline-client_client_Linux_x86_64.tar.gz",
+     "size": 8366953,
+     "source_url": "https://github.com/jhalter/mobius-hotline-client/releases/download/v0.8.0/mobius-hotline-client_client_Linux_x86_64.tar.gz",
+     "path": "mobius-client/v0.8.0/mobius-hotline-client_client_Linux_x86_64.tar.gz",
+     "mirrored": false
+    },
+    {
+     "name": "mobius-hotline-client_client_Windows_arm64.zip",
+     "size": 7892575,
+     "source_url": "https://github.com/jhalter/mobius-hotline-client/releases/download/v0.8.0/mobius-hotline-client_client_Windows_arm64.zip",
+     "path": "mobius-client/v0.8.0/mobius-hotline-client_client_Windows_arm64.zip",
+     "mirrored": false
+    },
+    {
+     "name": "mobius-hotline-client_client_Windows_x86_64.zip",
+     "size": 8703793,
+     "source_url": "https://github.com/jhalter/mobius-hotline-client/releases/download/v0.8.0/mobius-hotline-client_client_Windows_x86_64.zip",
+     "path": "mobius-client/v0.8.0/mobius-hotline-client_client_Windows_x86_64.zip",
+     "mirrored": false
+    }
+   ]
+  },
+  {
+   "version": "v0.7.1",
+   "title": "v0.7.1",
+   "date": "2026-12-22",
+   "url": "https://github.com/jhalter/mobius-hotline-client/releases/tag/v0.7.1",
+   "notes": "## Changelog\n* f53cbaecf23aea391ded1547f4f463276c87e9d7 Keep quiet connections as long as the Swift client does\n\n",
+   "prerelease": false,
+   "source": "github",
+   "files": [
+    {
+     "name": "mobius-hotline-client_client_Darwin_arm64.tar.gz",
+     "size": 7883593,
+     "source_url": "https://github.com/jhalter/mobius-hotline-client/releases/download/v0.7.1/mobius-hotline-client_client_Darwin_arm64.tar.gz",
+     "path": "mobius-client/v0.7.1/mobius-hotline-client_client_Darwin_arm64.tar.gz",
+     "mirrored": false
+    },
+    {
+     "name": "mobius-hotline-client_client_Darwin_x86_64.tar.gz",
+     "size": 8414560,
+     "source_url": "https://github.com/jhalter/mobius-hotline-client/releases/download/v0.7.1/mobius-hotline-client_client_Darwin_x86_64.tar.gz",
+     "path": "mobius-client/v0.7.1/mobius-hotline-client_client_Darwin_x86_64.tar.gz",
+     "mirrored": false
+    },
+    {
+     "name": "mobius-hotline-client_client_Linux_arm64.tar.gz",
+     "size": 7432694,
+     "source_url": "https://github.com/jhalter/mobius-hotline-client/releases/download/v0.7.1/mobius-hotline-client_client_Linux_arm64.tar.gz",
+     "path": "mobius-client/v0.7.1/mobius-hotline-client_client_Linux_arm64.tar.gz",
+     "mirrored": false
+    },
+    {
+     "name": "mobius-hotline-client_client_Linux_x86_64.tar.gz",
+     "size": 8134339,
+     "source_url": "https://github.com/jhalter/mobius-hotline-client/releases/download/v0.7.1/mobius-hotline-client_client_Linux_x86_64.tar.gz",
+     "path": "mobius-client/v0.7.1/mobius-hotline-client_client_Linux_x86_64.tar.gz",
+     "mirrored": false
+    },
+    {
+     "name": "mobius-hotline-client_client_Windows_arm64.zip",
+     "size": 7660675,
+     "source_url": "https://github.com/jhalter/mobius-hotline-client/releases/download/v0.7.1/mobius-hotline-client_client_Windows_arm64.zip",
+     "path": "mobius-client/v0.7.1/mobius-hotline-client_client_Windows_arm64.zip",
+     "mirrored": false
+    },
+    {
+     "name": "mobius-hotline-client_client_Windows_x86_64.zip",
+     "size": 8471235,
+     "source_url": "https://github.com/jhalter/mobius-hotline-client/releases/download/v0.7.1/mobius-hotline-client_client_Windows_x86_64.zip",
+     "path": "mobius-client/v0.7.1/mobius-hotline-client_client_Windows_x86_64.zip",
+     "mirrored": false
+    }
+   ]
+  },
+  {
    "version": "v0.7.0",
    "title": "v0.7.0",
    "date": "2026-12-21",
