@@ -11,7 +11,7 @@
   "hotline-server"
  ],
  "archived": false,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "intro": "Mobius is a [Hotline](https://en.wikipedia.org/wiki/Hotline_Communications) server for macOS, Linux, and Windows. Hotline is the late-90s chat, news, and file-sharing network that still has active servers today. Mobius aims to make running a server simple, with full compatibility for all popular Hotline clients.\n\nRun a server with the sample configuration in Docker:",
  "readme_images": [
   {
@@ -19,5 +19,5 @@
    "source": "https://raw.githubusercontent.com/jhalter/mobius/master/docs/mobius.png"
   }
  ],
- "readme_sha": "c37c77851677944fdfd521a6f1ee90af64440f44"
+ "readme_sha": "5726dbdefde2d45a85ddcc6973d81be2c0bc8c4f"
 }
