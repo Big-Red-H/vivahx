@@ -2,6 +2,66 @@
  "id": "mobius",
  "releases": [
   {
+   "version": "v0.25.0",
+   "title": "v0.25.0",
+   "date": "2026-12-24",
+   "url": "https://github.com/jhalter/mobius/releases/tag/v0.25.0",
+   "notes": "\r\n**Note** Flood limit is now on by default: MaxTransactionsPerMinute is 120 by default. After upgrading, a client that goes over it is disconnected and its IP address is banned for 30 minutes, matching the Hotline 1.9 server behavior.  Set it to 0 in config.yaml to turn it off.\r\n\r\n## Changelog\r\n* c492ff8503172d69e3d56a26b7d5bd700b39d690 Ban clients that flood the server with transactions\r\n* a0bee79d606209a789bb77c3aef9f55dfb479840 Bound resource fork sizes and send the sizes announced\r\n* 615a524a0503aece4f156276356f0206f6976a49 Build on Plan 9\r\n* e27d93bd4bf4159a708358a26f94aa27b4a142b8 Check the errors tests receive from server goroutines\r\n* bd8d45444019002d473e96358ad29a1ae81d1429 Clarify Homebrew support, logs, and ports in the README\r\n* 4b578c45f884040941e7020a707d6ca353cb5806 Follow go-hotline's API passes before its first release\r\n* 8ac951eb613417b1770418cbd5140508a5e2a777 Keep sessions open when a reply is too large or an info fork is empty\r\n* bea7c0b078952edd205b261ba528b86d12497b4e Let clients cancel downloads\r\n* fe1bbe6f345a6b6b170a570eec62b7d6f91ed62e List and manage files with forks too large to send\r\n* 115a5da7847158ae623a0080199543619a018ff3 Name the 64 KiB limit on client requests\r\n* 234ca661da332d491219891a5f7987bbec5c03c3 Own the path rules and tracker registration in Mobius\r\n* 7c741c1347e16cde06356dd1cb062b09999c8077 Preserve resource forks when resuming downloads\r\n* 35be1978da90426c59303597c94f2638b3f620d3 Publish Docker images from master only after tests and lint pass\r\n* b8ddab970158c0233c20317c3c74381040896612 Publish releases only after tests and lint pass\r\n* 4d3f30d16365a826f100a3c169ec65c73248a6ba Read transfer headers and account fields with hotline v0.2.0\r\n* 2d4d7879d57007d41412e0633e40925758146690 Reload feed mappings alongside threaded news on API reload and SIGHUP\r\n* 4f997d5afc63cb31313e29420abfa4e5ed60d5a5 Reload live server settings and report per-component results\r\n* e73f7ec7c95881877bd2e5b981ef1e74d9d79104 Remove release candidate handling from the release workflow\r\n* 1680deade55d0b416d787296a34f503708c69789 Replace the logo and default server banner with new artwork\r\n* e8f45a4ca5c4ce7e2463304a96499f2a96a5a08e Rewrite the README and move detailed reference into docs\r\n* 083ff85545661e6fbcea0d20f63291392bc994e3 Send the web page a banner links to\r\n* d6318d5c037a780b7871ccd2a4e518515bb659b4 Send what a download's transfer size counts\r\n* 3625593731242167f1a75284db9ba0b7e4b60a7f Stop a download whose file changed since it was requested\r\n* 2d9d786bd3a8dad9746d33c1865ea421f35c36e6 Use the embedded default banner when no configured banner loads at startup\r\n* 14edba3d3efd49f890fad59d02aa38564c9ad7af Use the go-hotline library for the Hotline protocol\r\n* f71ad042e1602d935a0104c9c99451fd390bb607 Use the hotline library's new type names\r\n* b01b7e6d92bb0d87dfb9908ed8321934314153c8 Use the published hotline library v0.1.0\r\n\r\n",
+   "prerelease": false,
+   "source": "github",
+   "files": [
+    {
+     "name": "mobius_server_Darwin_arm64.tar.gz",
+     "size": 8959460,
+     "source_url": "https://github.com/jhalter/mobius/releases/download/v0.25.0/mobius_server_Darwin_arm64.tar.gz",
+     "path": "mobius/v0.25.0/mobius_server_Darwin_arm64.tar.gz",
+     "mirrored": false
+    },
+    {
+     "name": "mobius_server_Darwin_x86_64.tar.gz",
+     "size": 9827507,
+     "source_url": "https://github.com/jhalter/mobius/releases/download/v0.25.0/mobius_server_Darwin_x86_64.tar.gz",
+     "path": "mobius/v0.25.0/mobius_server_Darwin_x86_64.tar.gz",
+     "mirrored": false
+    },
+    {
+     "name": "mobius_server_Linux_arm64.tar.gz",
+     "size": 8547338,
+     "source_url": "https://github.com/jhalter/mobius/releases/download/v0.25.0/mobius_server_Linux_arm64.tar.gz",
+     "path": "mobius/v0.25.0/mobius_server_Linux_arm64.tar.gz",
+     "mirrored": false
+    },
+    {
+     "name": "mobius_server_Linux_armv6.tar.gz",
+     "size": 8899940,
+     "source_url": "https://github.com/jhalter/mobius/releases/download/v0.25.0/mobius_server_Linux_armv6.tar.gz",
+     "path": "mobius/v0.25.0/mobius_server_Linux_armv6.tar.gz",
+     "mirrored": false
+    },
+    {
+     "name": "mobius_server_Linux_x86_64.tar.gz",
+     "size": 9627254,
+     "source_url": "https://github.com/jhalter/mobius/releases/download/v0.25.0/mobius_server_Linux_x86_64.tar.gz",
+     "path": "mobius/v0.25.0/mobius_server_Linux_x86_64.tar.gz",
+     "mirrored": false
+    },
+    {
+     "name": "mobius_server_Windows_arm64.zip",
+     "size": 8651193,
+     "source_url": "https://github.com/jhalter/mobius/releases/download/v0.25.0/mobius_server_Windows_arm64.zip",
+     "path": "mobius/v0.25.0/mobius_server_Windows_arm64.zip",
+     "mirrored": false
+    },
+    {
+     "name": "mobius_server_Windows_x86_64.zip",
+     "size": 9896369,
+     "source_url": "https://github.com/jhalter/mobius/releases/download/v0.25.0/mobius_server_Windows_x86_64.zip",
+     "path": "mobius/v0.25.0/mobius_server_Windows_x86_64.zip",
+     "mirrored": false
+    }
+   ]
+  },
+  {
    "version": "v0.24.2",
    "title": "v0.24.2",
    "date": "2026-12-19",
