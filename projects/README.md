@@ -106,7 +106,7 @@ Downloads link to each `url`, so it has to keep working. Classic Mac software sh
 |---|---|---|---|---|
 | [Decline](decline/) | Clients | 1.0-build-11 (2025-09-06) | [dubsdotla/decline](https://github.com/dubsdotla/decline) |  |
 | [GtkHx](gtkhx/) | Clients | v1.6.2 (2026-10-22) | [mishan/gtkhx](https://github.com/mishan/gtkhx) | 1 |
-| [Heidrun](heidrun/) | Clients | 1.8.1 (2026-11-12) | [franckjej/heidrun](https://github.com/franckjej/heidrun) |  |
+| [Heidrun](heidrun/) | Clients | 1.9.0 (2026-12-26) | [franckjej/heidrun](https://github.com/franckjej/heidrun) |  |
 | [Hot Lime](hot-lime/) | Clients |  | [hjcoda/hot-lime-client](https://github.com/hjcoda/hot-lime-client) |  |
 | [Hotline (pennig)](pennig-hotline/) | Clients |  | [pennig/hotline](https://github.com/pennig/hotline) |  |
 | [Hotline (SwiftUI)](hotline-swiftui/) | Clients | 1.0beta33 (2026-11-20) | [mierau/hotline](https://github.com/mierau/hotline) |  |
@@ -124,7 +124,7 @@ Downloads link to each `url`, so it has to keep working. Classic Mac software sh
 | [shx (I2P)](shx-i2p/) | Clients |  | [orignal/shx-i2p](https://github.com/orignal/shx-i2p) |  |
 | [SilverWing](silverwing/) | Clients |  | [HaikuArchives/SilverWing](https://github.com/HaikuArchives/SilverWing) |  |
 | [Zephyr](zephyr/) | Clients |  | [website](https://agora.vespernet.net/) | 1 |
-| [Heidrun Server](heidrun-server/) | Servers | 1.5.2 (2026-10-14) | [franckjej/heidrun-server](https://github.com/franckjej/heidrun-server) |  |
+| [Heidrun Server](heidrun-server/) | Servers | 1.5.4 (2026-12-26) | [franckjej/heidrun-server](https://github.com/franckjej/heidrun-server) |  |
 | [Hotline Docker images](hotline-docker/) | Servers |  | [mishan/hotline-docker](https://github.com/mishan/hotline-docker) |  |
 | [Hotline Server](hotline-server/) | Servers | 1.9.1 (2003-01-01) | [website](http://hlwiki.com/servers/) |  |
 | [Hotline Server (NebuHiiEjamu)](nebu-hotline/) | Servers |  | [NebuHiiEjamu/Hotline](https://github.com/NebuHiiEjamu/Hotline) |  |

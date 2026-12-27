@@ -2,6 +2,26 @@
  "id": "heidrun-server",
  "releases": [
   {
+   "version": "1.5.4",
+   "title": "1.5.4",
+   "date": "2026-12-26",
+   "url": "https://github.com/franckjej/heidrun-server/releases/tag/1.5.4",
+   "notes": "### Fixed\n- **Private chat topic:** people who join later get the current one.\n",
+   "prerelease": false,
+   "source": "github",
+   "files": []
+  },
+  {
+   "version": "1.5.3",
+   "title": "1.5.3",
+   "date": "2026-12-26",
+   "url": "https://github.com/franckjej/heidrun-server/releases/tag/1.5.3",
+   "notes": "### Fixed\n- **Private chat lines stay private.** They were sent to everyone as public chat; now only the room's members get them, `/me` included.\n",
+   "prerelease": false,
+   "source": "github",
+   "files": []
+  },
+  {
    "version": "1.5.2",
    "title": "1.5.2",
    "date": "2026-10-14",
