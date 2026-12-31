@@ -2,6 +2,66 @@
  "id": "mobius",
  "releases": [
   {
+   "version": "v0.26.1",
+   "title": "v0.26.1",
+   "date": "2026-12-31",
+   "url": "https://github.com/jhalter/mobius/releases/tag/v0.26.1",
+   "notes": "# Mobius Server v0.26.1\n\nFixes Large Files transfers failing with some clients. v0.26.0 refused several transfer handshakes that the extension allows, so those clients could not upload or download anything.\n\nThanks to fogWraith for the report and patch (#181).\n\n## Changelog\n* 9381d5ab89db087f8b4176b20de0251520c37766 Accept the classic handshake forms that Large File clients send\n\n\n",
+   "prerelease": false,
+   "source": "github",
+   "files": [
+    {
+     "name": "mobius_server_Darwin_arm64.tar.gz",
+     "size": 9176965,
+     "source_url": "https://github.com/jhalter/mobius/releases/download/v0.26.1/mobius_server_Darwin_arm64.tar.gz",
+     "path": "mobius/v0.26.1/mobius_server_Darwin_arm64.tar.gz",
+     "mirrored": false
+    },
+    {
+     "name": "mobius_server_Darwin_x86_64.tar.gz",
+     "size": 10069537,
+     "source_url": "https://github.com/jhalter/mobius/releases/download/v0.26.1/mobius_server_Darwin_x86_64.tar.gz",
+     "path": "mobius/v0.26.1/mobius_server_Darwin_x86_64.tar.gz",
+     "mirrored": false
+    },
+    {
+     "name": "mobius_server_Linux_arm64.tar.gz",
+     "size": 8761882,
+     "source_url": "https://github.com/jhalter/mobius/releases/download/v0.26.1/mobius_server_Linux_arm64.tar.gz",
+     "path": "mobius/v0.26.1/mobius_server_Linux_arm64.tar.gz",
+     "mirrored": false
+    },
+    {
+     "name": "mobius_server_Linux_armv6.tar.gz",
+     "size": 9123862,
+     "source_url": "https://github.com/jhalter/mobius/releases/download/v0.26.1/mobius_server_Linux_armv6.tar.gz",
+     "path": "mobius/v0.26.1/mobius_server_Linux_armv6.tar.gz",
+     "mirrored": false
+    },
+    {
+     "name": "mobius_server_Linux_x86_64.tar.gz",
+     "size": 9859948,
+     "source_url": "https://github.com/jhalter/mobius/releases/download/v0.26.1/mobius_server_Linux_x86_64.tar.gz",
+     "path": "mobius/v0.26.1/mobius_server_Linux_x86_64.tar.gz",
+     "mirrored": false
+    },
+    {
+     "name": "mobius_server_Windows_arm64.zip",
+     "size": 8870984,
+     "source_url": "https://github.com/jhalter/mobius/releases/download/v0.26.1/mobius_server_Windows_arm64.zip",
+     "path": "mobius/v0.26.1/mobius_server_Windows_arm64.zip",
+     "mirrored": false
+    },
+    {
+     "name": "mobius_server_Windows_x86_64.zip",
+     "size": 10133643,
+     "source_url": "https://github.com/jhalter/mobius/releases/download/v0.26.1/mobius_server_Windows_x86_64.zip",
+     "path": "mobius/v0.26.1/mobius_server_Windows_x86_64.zip",
+     "mirrored": false
+    }
+   ]
+  },
+  {
    "version": "v0.26.0",
    "title": "v0.26.0",
    "date": "2026-12-31",
