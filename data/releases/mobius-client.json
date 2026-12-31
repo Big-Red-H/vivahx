@@ -2,6 +2,59 @@
  "id": "mobius-client",
  "releases": [
   {
+   "version": "v0.12.0",
+   "title": "v0.12.0",
+   "date": "2026-12-31",
+   "url": "https://github.com/jhalter/mobius-hotline-client/releases/tag/v0.12.0",
+   "notes": "## Changelog\n* 6e38349285b6fb67b02b724c178fc4668d7bd965 Handle deferred close results in large transfer tests\n* 11dc341f6448fa454ed9470802fe604f7b84145d Offer file search on every terminal client login\n* 935c4080a48e98798b329f62a042299845440c62 Search remote files in the terminal client\n* 33a24af601075621bb571d3e7bf29735d4273b2b Upload and download large Hotline files and folders\n* 322581c92899d683933f55779c51c947c98676f7 Use hotline v0.5.0 for file search and large transfers\n* 27a7efd79910e508e8164c64ffaba96b2a0bd2b6 Use the File Search reason field for terminal retry guidance\n\n",
+   "prerelease": false,
+   "source": "github",
+   "files": [
+    {
+     "name": "mobius-hotline-client_client_Darwin_arm64.tar.gz",
+     "size": 8264712,
+     "source_url": "https://github.com/jhalter/mobius-hotline-client/releases/download/v0.12.0/mobius-hotline-client_client_Darwin_arm64.tar.gz",
+     "path": "mobius-client/v0.12.0/mobius-hotline-client_client_Darwin_arm64.tar.gz",
+     "mirrored": false
+    },
+    {
+     "name": "mobius-hotline-client_client_Darwin_x86_64.tar.gz",
+     "size": 8806119,
+     "source_url": "https://github.com/jhalter/mobius-hotline-client/releases/download/v0.12.0/mobius-hotline-client_client_Darwin_x86_64.tar.gz",
+     "path": "mobius-client/v0.12.0/mobius-hotline-client_client_Darwin_x86_64.tar.gz",
+     "mirrored": false
+    },
+    {
+     "name": "mobius-hotline-client_client_Linux_arm64.tar.gz",
+     "size": 7810231,
+     "source_url": "https://github.com/jhalter/mobius-hotline-client/releases/download/v0.12.0/mobius-hotline-client_client_Linux_arm64.tar.gz",
+     "path": "mobius-client/v0.12.0/mobius-hotline-client_client_Linux_arm64.tar.gz",
+     "mirrored": false
+    },
+    {
+     "name": "mobius-hotline-client_client_Linux_x86_64.tar.gz",
+     "size": 8525144,
+     "source_url": "https://github.com/jhalter/mobius-hotline-client/releases/download/v0.12.0/mobius-hotline-client_client_Linux_x86_64.tar.gz",
+     "path": "mobius-client/v0.12.0/mobius-hotline-client_client_Linux_x86_64.tar.gz",
+     "mirrored": false
+    },
+    {
+     "name": "mobius-hotline-client_client_Windows_arm64.zip",
+     "size": 8036238,
+     "source_url": "https://github.com/jhalter/mobius-hotline-client/releases/download/v0.12.0/mobius-hotline-client_client_Windows_arm64.zip",
+     "path": "mobius-client/v0.12.0/mobius-hotline-client_client_Windows_arm64.zip",
+     "mirrored": false
+    },
+    {
+     "name": "mobius-hotline-client_client_Windows_x86_64.zip",
+     "size": 8861361,
+     "source_url": "https://github.com/jhalter/mobius-hotline-client/releases/download/v0.12.0/mobius-hotline-client_client_Windows_x86_64.zip",
+     "path": "mobius-client/v0.12.0/mobius-hotline-client_client_Windows_x86_64.zip",
+     "mirrored": false
+    }
+   ]
+  },
+  {
    "version": "v0.11.1",
    "title": "v0.11.1",
    "date": "2026-12-28",
